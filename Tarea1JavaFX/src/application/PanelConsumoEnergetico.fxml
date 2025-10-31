@@ -40,13 +40,13 @@
 	<left>
 		<VBox prefHeight="402.0" prefWidth="153.0" BorderPane.alignment="CENTER">
 			<children>
-				<Button id="BtnMonitorizacion" maxWidth="Infinity" prefHeight="33.0" text="Monitorización">
+				<Button fx:id="BtnMonitorizacion" maxWidth="Infinity" prefHeight="33.0" text="Monitorización" onAction="#cargarMonitorizacion">
 					<VBox.margin>
 						<Insets top="40.0" />
 					</VBox.margin>
 				</Button>
 				<Button id="BtnConfig" maxWidth="Infinity" prefHeight="33.0" text="Configuración" />
-				<Button id="BtnStats" maxWidth="Infinity" prefHeight="31.0" text="Estadísticas" />
+				<Button fx:id="BtnStats" maxWidth="Infinity" prefHeight="31.0" text="Estadísticas" onAction="#cargarConsumo"/>
 			</children>
 		</VBox>
 	</left>
@@ -133,7 +133,7 @@
       <VBox prefHeight="473.0" prefWidth="381.0" BorderPane.alignment="CENTER">
          <children>
             <Label text="Historico de Consumo" />
-            <TableView fx:id="Tabla" prefHeight="282.0" prefWidth="381.0">
+            <TableView fx:id="tablaGeneral" prefHeight="282.0" prefWidth="381.0">
               <columns>
                 <TableColumn fx:id="ColumnaTabla1" prefWidth="75.0" text="C1" />
                 <TableColumn fx:id="ColumnaTabla2" prefWidth="75.0" text="C2" />
